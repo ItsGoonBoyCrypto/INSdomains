@@ -34,6 +34,7 @@ const COLS: { title: string; items: FooterItem[] }[] = [
     items: [
       { label: "Igra Explorer", href: "https://explorer.igralabs.com", external: true },
       { label: "Igra Labs", href: "https://igralabs.com", external: true },
+      { label: "Testnet names", href: "/testnet" },
       { label: "Treasury Safe", href: "https://explorer.igralabs.com/address/0x7447F0e5CDfa55ceF123F8d2E0B2c981d1807aA1", external: true },
     ],
   },

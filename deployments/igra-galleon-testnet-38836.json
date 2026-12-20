@@ -1,0 +1,24 @@
+{
+  "network": "Igra Galleon Testnet",
+  "chainId": 38836,
+  "rpc": "https://galleon-testnet.igralabs.com:8545",
+  "explorer": "https://explorer.galleon-testnet.igralabs.com",
+  "deployedAt": "2026-12-20",
+  "deployScript": "contracts/script/DeployGalleonTestnet.s.sol",
+  "deployer": "0xE65D237a7Cd048Dfd5225B96a924426c48efD463",
+  "owner": "0xE65D237a7Cd048Dfd5225B96a924426c48efD463",
+  "deployBlocks": { "from": 28570952, "to": 28570972 },
+  "contracts": {
+    "INSRegistryIgraV2": "0x544Cd14B90BD16385314E38496813d2C89Be6f8d",
+    "INSResolverV2": "0x937E3aE1B2E4656A3a9E9758d1fa90267FF9b4e8",
+    "INSReverseResolver": "0xfA97b680E370C0cAb0AF8a79b8292E4F530134b0"
+  },
+  "pricing": {
+    "forever": "0 for every length tier (gas only)",
+    "annual": "mainnet defaults, unused by the /testnet page"
+  },
+  "notes": [
+    "No V1 registry on testnet: the constructor was given 0x000000000000000000000000000000000000dEaD, so claimV1Forever always reverts.",
+    "No marketplace or subname extension on testnet."
+  ]
+}

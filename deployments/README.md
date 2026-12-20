@@ -54,6 +54,24 @@ Raw broadcast receipts:
 - ReverseResolver: [`../contracts/broadcast/DeployReverseResolver.s.sol/38833/run-latest.json`](../contracts/broadcast/DeployReverseResolver.s.sol/38833/run-latest.json)
 - Marketplace: [`igra-mainnet-marketplace-38833.json`](./igra-mainnet-marketplace-38833.json) (deploy tx `0x2f74bb10888db7b3f31f7a171776eafb12d4f24e295e28e9d978997a90cb0e1a`, block 4801985, gas 1,246,840)
 
+## Igra Galleon Testnet (chain 38836)
+
+Deployed 2026-12-20 for integrators and for the free-mint page at `/testnet`. Same source as mainnet, deployed with
+`contracts/script/DeployGalleonTestnet.s.sol`.
+
+| Contract               | Address                                      | Notes |
+|------------------------|----------------------------------------------|-------|
+| **INSRegistryIgraV2**  | `0x544Cd14B90BD16385314E38496813d2C89Be6f8d` | Every Forever length tier is priced at 0, so a mint costs gas only. Annual pricing keeps the mainnet defaults. |
+| **INSResolverV2**      | `0x937E3aE1B2E4656A3a9E9758d1fa90267FF9b4e8` | Bound to the testnet Registry. |
+| **INSReverseResolver** | `0xfA97b680E370C0cAb0AF8a79b8292E4F530134b0` | Bound to the testnet Registry. |
+
+- **Owner / deployer:** `0xE65D237a7Cd048Dfd5225B96a924426c48efD463` (a testnet-only wallet, not the Safe).
+- **No V1 registry on testnet.** The constructor was given `0x000000000000000000000000000000000000dEaD`, so `claimV1Forever` always reverts there.
+- **No Marketplace or Subname extension on testnet.**
+- **RPC:** `https://galleon-testnet.igralabs.com:8545` (legacy gas only, about 2000 gwei minimum; use 2200).
+- **Explorer:** https://explorer.galleon-testnet.igralabs.com
+- Machine-readable copy: [`igra-galleon-testnet-38836.json`](./igra-galleon-testnet-38836.json)
+
 ## Reverse resolution
 
 `INSReverseResolver` is a standalone sidecar contract. It has no owner,
